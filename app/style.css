@@ -1,0 +1,156 @@
+
+.stApp {
+    background-color: #F7F6EF;
+    color: #263D32;
+    font-family: sans-serif;
+}
+
+.block-container {
+    max-width: 1100px;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
+
+.hero {
+    background: linear-gradient(135deg, #183D32, #426B50);
+    padding: 40px 50px;
+    border-radius: 24px;
+    color: white;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-mascot {
+    width: 180px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.hero h1 {
+    color: white !important;
+    font-size: 42px !important;
+    font-weight: 750 !important;
+}
+
+.hero p {
+    color: #E2EBDD;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.section-title {
+    color: #244B38;
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.info-card {
+    background: white;
+    padding: 24px;
+    border: 1px solid #E5E9DF;
+    border-radius: 18px;
+    min-height: 130px;
+}
+
+.info-card h3 {
+    color: #315B43;
+    font-size: 18px;
+}
+
+.info-card p {
+    color: #788579;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+[data-testid="stFileUploader"] {
+    background: #EDF1E8;
+    border: 1px dashed #9BAD96;
+    border-radius: 18px;
+    padding: 20px;
+}
+
+.stButton > button {
+    background: #315B43;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 20px;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background: #183D32;
+    color: white;
+}
+
+.footer {
+    text-align: center;
+    color: #899588;
+    font-size: 12px;
+    padding-top: 35px;
+}
+
+[data-testid="stMetricLabel"] p {
+    color: #5F6F63 !important;
+    font-size: 15px !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #183D32 !important;
+    font-weight: 700 !important;
+}
+
+.section-desc {
+    color: #5F6F63;
+    margin-bottom: 16px;
+}
+
+.result-card {
+    background: #EDF1E8;
+    border: 1px solid #D5DECF;
+    border-radius: 18px;
+    padding: 20px 28px;
+    margin-bottom: 20px;
+}
+
+.result-card h2 {
+    color: #244B38;
+    margin: 0;
+}
+
+.result-card p {
+    color: #5F6F63;
+    margin: 2px 0 0 0;
+}
+
+.tips-card {
+    background: #EDF1E8;
+    border: 1px solid #D5DECF;
+    border-left: 5px solid #315B43;
+    border-radius: 14px;
+    padding: 16px 24px;
+    margin-bottom: 16px;
+}
+.tips-card h4 { color: #244B38; margin: 0 0 8px 0; }
+.tips-card ul { margin: 0; padding-left: 20px; color: #3F5546; line-height: 1.8; }
+
+[data-testid="stAlert"] {
+    background: #E3EEDF !important;
+    border-radius: 12px;
+}
+
+[data-testid="stAlert"] * {
+    color: #183D32 !important;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #FFFFFF;
+    border: 1px solid #E0E6DA !important;
+    border-radius: 16px !important;
+    padding: 6px 8px;
+}
