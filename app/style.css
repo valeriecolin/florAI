@@ -154,3 +154,52 @@
     border-radius: 16px !important;
     padding: 6px 8px;
 }
+
+@media (max-width: 640px) {
+  .block-container {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  .hero {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    height: auto !important;
+    padding: 1.5rem 1rem !important;
+    gap: 0.75rem !important;
+  }
+  .hero-mascot {
+    position: static !important;
+    width: 110px !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+  .hero-text { margin: 0 !important; padding: 0 !important; width: 100% !important; }
+  .hero-text h1 { font-size: 2rem !important; line-height: 1.2 !important; }
+  .hero-text p { font-size: 0.95rem !important; }
+  .hero-text p br { display: none; }
+
+  .section-title { font-size: 1.4rem !important; }
+  .section-desc {
+    font-size: 0.95rem !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .info-card, .tips-card, .result-card {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    box-sizing: border-box !important;
+    padding: 1rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+  .result-card h2 { font-size: 1.4rem !important; }
+  .tips-card ul { padding-left: 1.2rem !important; }
+
+  .footer { font-size: 0.85rem !important; text-align: center !important; }
+
+  img { max-width: 100%; }
+}
