@@ -111,7 +111,7 @@ with open(CSS_PATH, "r") as file:
 # 3. LOAD MODEL
 # =====================================
 
-MODEL_PATH = "/content/drive/MyDrive/florai/cnn_cabai_2.keras"
+MODEL_PATH = APP_DIR.resolve().parent / "cnn_cabai_2.keras"
 
 @st.cache_resource
 def load_model():
